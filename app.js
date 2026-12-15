@@ -1,4 +1,4 @@
-const REDIRECT_URL = "https://example.com/";
+const REDIRECT_URL = "http://localhost:4200/acompanhar-pedido";
 const COUNTDOWN_SECONDS = 30;
 
 const amountElement = document.querySelector("#amount");
