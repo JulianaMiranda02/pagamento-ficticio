@@ -1,5 +1,5 @@
 const REDIRECT_URL = "http://localhost:4200/acompanhar-pedido";
-const COUNTDOWN_SECONDS = 30;
+const COUNTDOWN_SECONDS = 15;
 
 const amountElement = document.querySelector("#amount");
 const countdownElement = document.querySelector("#countdown");
